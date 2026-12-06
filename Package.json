@@ -1,0 +1,12 @@
+{
+  "name": "eagler-heroku-relay",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "eaglerrelayjs": "github:WebMCDevelopment/EaglerRelayJS",
+    "express": "^4.18.2"
+  }
+}
